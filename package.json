@@ -41,7 +41,7 @@
     "axios": "^1.15.0",
     "azure-pipelines-task-lib": "^5.2.6",
     "azure-pipelines-tool-lib": "^2.0.10",
-    "glob": "^13.0.0"
+    "glob": "^14.0.6"
   },
   "devDependencies": {
     "@types/jest": "^29.5.0",
